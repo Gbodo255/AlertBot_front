@@ -29,11 +29,11 @@ export function IncidentForm() {
     }
 
     createAlert({
-      reporter: formData.name,
+      reporter_name: formData.name,
+      content: formData.description,
       type: formData.type,
-      urgency: formData.urgency,
-      details: formData.description,
-      status: "sent"
+      urgency_level: formData.urgency,
+      channels: ["telegram"],
     }, {
       onSuccess: () => setIsSuccess(true)
     })

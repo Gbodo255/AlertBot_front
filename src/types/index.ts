@@ -1,5 +1,5 @@
 export type Urgency = "Faible" | "Moyen" | "Critique";
-export type AlertStatus = "sent" | "pending" | "resolved";
+export type AlertStatus = "sent" | "pending" | "resolved" | "failed";
 
 export interface Alert {
   id: string;
