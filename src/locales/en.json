@@ -1,0 +1,158 @@
+{
+  "nav": {
+    "problems": "Problems",
+    "solution": "Solution",
+    "workflow": "How it works",
+    "cta": "Report Incident"
+  },
+  "hero": {
+    "headline": "Report. Alert. Breathe.",
+    "subtext": "A form in seconds. An immediate alert in your Telegram group. Your team reacts before it gets worse.",
+    "cta_report": "Report Incident",
+    "cta_demo": "View Demo",
+    "stat_time": "to report",
+    "stat_delivery": "delivered on Telegram",
+    "stat_middlemen": "intermediaries"
+  },
+  "problem": {
+    "title": "Tired of lingering alerts?",
+    "sub": "In most teams, incidents lose time long before they are handled.",
+    "list": [
+      { "title": "Info gets lost", "desc": "Too many steps between the problem and the team. The chain breaks before arrival." },
+      { "title": "It's blurry", "desc": "No one knows what to do or where to start. The problem grows." },
+      { "title": "It's slow", "desc": "Panic often arrives before the solution. Every second counts." }
+    ]
+  },
+  "solution": {
+    "title": "Simple. Fast. Concrete.",
+    "sub": "AlertBot eliminates any friction between the person seeing the problem and the team fixing it. A form, an alert, an action.",
+    "features": ["Intuitive Form", "Structured Format", "Telegram Webhook", "Urgency Levels"],
+    "cards": [
+      { "title": "Lightning Form", "desc": "Only the essentials to not lose a single second.", "tag": "→ Fast" },
+      { "title": "Clean Format", "desc": "Useful information, structured for immediate action.", "tag": "→ Clear" },
+      { "title": "Direct Telegram", "desc": "Where everything happens — in the team's pocket.", "tag": "→ Instant" }
+    ]
+  },
+  "carousel": [
+    { "text": "Your team, alerted in real time.", "sub": "Immediate collaboration as soon as the incident is detected." },
+    { "text": "Structure your alerts effortlessly.", "sub": "Every detail counts. AlertBot formats the essentials for you." },
+    { "text": "Urgency handled wherever you are.", "sub": "Directly on Telegram, the developers' favorite platform." }
+  ],
+  "workflow": {
+    "title": "How it works",
+    "sub": "A three-step process designed for speed. We eliminate the superfluous so the urgency is handled immediately.",
+    "demo_label": "Interactive Demo",
+    "steps": [
+      { "label": "STEP 01", "title": "Fast Input", "desc": "A form reduced to the essentials to not lose a second facing the incident." },
+      { "label": "STEP 02", "title": "Auto Structure", "desc": "AlertBot formats your data so it is immediately actionable by the team." },
+      { "label": "STEP 03", "title": "Instant Alert", "desc": "Immediate notification on Telegram with all critical urgency details." }
+    ]
+  },
+  "demo": {
+    "title": "📋 Report Incident",
+    "name_label": "Your Name",
+    "name_val": "John Doe",
+    "type_label": "Problem Type",
+    "type_val": "Server Outage  ▾",
+    "urgency_label": "Urgency",
+    "urgency_levels": ["Low", "Medium", "Urgent"],
+    "desc_label": "Description",
+    "desc_val": "500 errors on the payment module.",
+    "btn_send": "Send Alert",
+    "btn_sending": "Sending...",
+    "btn_done": "Sent!",
+    "tg_group": "Prod Team Group",
+    "tg_bot": "Telegram · Bot",
+    "tg_today": "Today",
+    "tg_old_msg": "✅ v2.1 deployment confirmed",
+    "tg_alert_title": "🚨 URGENT · SERVER OUTAGE",
+    "tg_alert_reporter": "Reported by",
+    "tg_now": "JUST NOW"
+  },
+  "footer": {
+    "cta_title": "Save time on the unexpected.",
+    "cta_sub": "Join the teams managing their incidents with the speed and clarity of the future.",
+    "cta_btn": "Start for free",
+    "copy": "AlertBot. Built for speed.",
+    "links": ["Twitter (X)", "GitHub", "LinkedIn"]
+  },
+  "form_page": {
+    "back": "Cancel",
+    "title": "Report Incident",
+    "sub": "Fill in the details to alert the team in real time.",
+    "success_title": "Alert Sent!",
+    "success_sub": "Your team has been notified instantly on Telegram. Calms returns... almost.",
+    "success_btn": "Back to Home",
+    "field_name": "Your Name or Team",
+    "field_type": "Incident Type",
+    "field_urgency": "Urgency Level",
+    "field_desc": "Alert Message",
+    "placeholder_name": "Ex: John Doe / Team Frontend",
+    "placeholder_desc": "Describe the incident as precisely as possible...",
+    "btn_submit": "Notify Team on Telegram",
+    "btn_submitting": "Sending in progress..."
+  },
+  "dashboard": {
+    "nav_home": "Home",
+    "nav_space": "My Space",
+    "logout": "Logout",
+    "overview": "Overview",
+    "history": "Alert History",
+    "search": "Search for...",
+    "add_alert": "Add alert",
+    "sidebar": {
+      "dashboard": "Dashboard",
+      "team": "Team",
+      "pricing": "Pricing",
+      "integrations": "Integrations",
+      "settings": "Settings"
+    },
+    "stats": {
+      "total": "Total Alerts",
+      "urgent": "24h Urgency",
+      "avg_time": "Avg. Delivery"
+    },
+    "table": {
+      "id": "ID",
+      "status": "Status",
+      "reporter": "Reporter",
+      "type": "Type",
+      "date": "Date"
+    },
+    "status": {
+      "sent": "Sent",
+      "pending": "Pending",
+      "resolved": "Resolved",
+      "urgent": "Urgent"
+    },
+    "team_view": {
+      "title": "Team Members",
+      "subtitle": "Manage access and roles for your collaborators.",
+      "role": "Role",
+      "status": "Status",
+      "admin": "Administrator",
+      "dev": "Developer",
+      "online": "Online",
+      "offline": "Offline"
+    },
+    "pricing_view": {
+      "title": "Plans & Pricing",
+      "subtitle": "Choose the plan adapted to your team size.",
+      "starter": "Starter",
+      "pro": "Professional",
+      "ent": "Enterprise",
+      "current": "Current plan",
+      "upgrade": "Upgrade",
+      "features": ["Unlimited Alerts", "Custom Webhooks", "Priority Support", "1 Year History"]
+    }
+  },
+  "login": {
+    "title": "Login",
+    "sub": "Enter your credentials to manage alerts.",
+    "email": "Email Address",
+    "pass": "Password",
+    "btn": "Login",
+    "loading": "Connecting...",
+    "error": "Invalid credentials"
+  }
+}

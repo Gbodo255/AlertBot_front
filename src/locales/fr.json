@@ -1,0 +1,158 @@
+{
+  "nav": {
+    "problems": "Problèmes",
+    "solution": "Solution",
+    "workflow": "Comment ça marche",
+    "cta": "Signaler un incident"
+  },
+  "hero": {
+    "headline": "Signalez. Alertez. Respirez.",
+    "subtext": "Un formulaire en quelques secondes. Une alerte immédiate dans votre groupe Telegram. Votre équipe réagit avant que ça empire.",
+    "cta_report": "Signaler un incident",
+    "cta_demo": "Voir la démo",
+    "stat_time": "pour signaler",
+    "stat_delivery": "livré sur Telegram",
+    "stat_middlemen": "intermédiaires"
+  },
+  "problem": {
+    "title": "Marre des alertes qui traînent ?",
+    "sub": "Dans la plupart des équipes, les incidents perdent du temps bien avant d'être traités.",
+    "list": [
+      { "title": "L'info se perd", "desc": "Trop d'étapes entre le problème et l'équipe. La chaîne casse avant d'arriver." },
+      { "title": "C'est flou", "desc": "Personne ne sait quoi faire ni par où commencer. Le problème grossit." },
+      { "title": "C'est lent", "desc": "La panique arrive souvent avant la solution. Chaque seconde compte." }
+    ]
+  },
+  "solution": {
+    "title": "Simple. Rapide. Concret.",
+    "sub": "AlertBot élimine toute friction entre la personne qui voit le problème et l'équipe qui le règle. Un formulaire, une alerte, une action.",
+    "features": ["Formulaire intuitif", "Format structuré", "Webhook Telegram", "Niveaux d'urgence"],
+    "cards": [
+      { "title": "Formulaire éclair", "desc": "Que l'essentiel pour ne pas perdre une seconde.", "tag": "→ Rapide" },
+      { "title": "Format nickel", "desc": "L'info utile, structurée pour une action immédiate.", "tag": "→ Clair" },
+      { "title": "Direct Telegram", "desc": "Là où tout se passe — dans la poche de l'équipe.", "tag": "→ Instantané" }
+    ]
+  },
+  "carousel": [
+    { "text": "Votre équipe, alertée en temps réel.", "sub": "Une collaboration immédiate dès que l'incident est détecté." },
+    { "text": "Structurez vos alertes sans effort.", "sub": "Chaque détail compte. AlertBot formate l'essentiel pour vous." },
+    { "text": "L'urgence traitée où que vous soyez.", "sub": "Directement sur Telegram, la plateforme préférée des développeurs." }
+  ],
+  "workflow": {
+    "title": "Comment ça marche",
+    "sub": "Un processus en trois temps désigné pour la rapidité. On élimine le superflu pour que l'urgence soit traitée immédiatement.",
+    "demo_label": "Démo Interactive",
+    "steps": [
+      { "label": "ÉTAPE 01", "title": "Saisie rapide", "desc": "Un formulaire réduit à l'essentiel pour ne pas perdre une seconde face à l'incident." },
+      { "label": "ÉTAPE 02", "title": "Structure auto", "desc": "AlertBot formate vos données pour qu'elles soient immédiatement exploitables par l'équipe." },
+      { "label": "ÉTAPE 03", "title": "Alerte instantanée", "desc": "Notification immédiate sur Telegram avec tous les détails critiques de l'urgence." }
+    ]
+  },
+  "demo": {
+    "title": "📋 Signaler un incident",
+    "name_label": "Votre nom",
+    "name_val": "Marie Dupont",
+    "type_label": "Type de problème",
+    "type_val": "Panne serveur  ▾",
+    "urgency_label": "Urgence",
+    "urgency_levels": ["Faible", "Moyen", "Urgent"],
+    "desc_label": "Description",
+    "desc_val": "Erreurs 500 sur le module de paiement.",
+    "btn_send": "Envoyer l'alerte",
+    "btn_sending": "Envoi...",
+    "btn_done": "Envoyée !",
+    "tg_group": "Groupe Équipe Prod",
+    "tg_bot": "Telegram · Bot",
+    "tg_today": "Aujourd'hui",
+    "tg_old_msg": "✅ Déploiement v2.1 confirmé",
+    "tg_alert_title": "🚨 URGENT · PANNE SERVEUR",
+    "tg_alert_reporter": "Signalé par",
+    "tg_now": "À L'INSTANT"
+  },
+  "footer": {
+    "cta_title": "Gagnez du temps sur l'imprévu.",
+    "cta_sub": "Rejoignez les équipes qui gèrent leurs incidents avec la rapidité et la clarté du futur.",
+    "cta_btn": "Commencer gratuitement",
+    "copy": "AlertBot. Built for speed.",
+    "links": ["Twitter (X)", "GitHub", "LinkedIn"]
+  },
+  "form_page": {
+    "back": "Annuler",
+    "title": "Signaler un incident",
+    "sub": "Remplissez les détails pour alerter l'équipe en temps réel.",
+    "success_title": "Alerte envoyée !",
+    "success_sub": "Votre équipe a été notifiée instantanément sur Telegram. Le calme revient... ou presque.",
+    "success_btn": "Retour à l'accueil",
+    "field_name": "Votre Nom ou Équipe",
+    "field_type": "Type d'incident",
+    "field_urgency": "Niveau d'urgence",
+    "field_desc": "Message d'alerte",
+    "placeholder_name": "Ex: Marie Dupont / Team Frontend",
+    "placeholder_desc": "Décrivez l'incident avec le plus de précision possible...",
+    "btn_submit": "Notifier l'équipe sur Telegram",
+    "btn_submitting": "Envoi en cours..."
+  },
+  "dashboard": {
+    "nav_home": "Accueil",
+    "nav_space": "Mon Espace",
+    "logout": "Déconnexion",
+    "overview": "Vue d'ensemble",
+    "history": "Historique des alertes",
+    "search": "Rechercher...",
+    "add_alert": "Signaler",
+    "sidebar": {
+      "dashboard": "Tableau de bord",
+      "team": "Équipe",
+      "pricing": "Tarification",
+      "integrations": "Intégrations",
+      "settings": "Paramètres"
+    },
+    "stats": {
+      "total": "Total Alertes",
+      "urgent": "Urgences 24h",
+      "avg_time": "Temps moy. (reçu)"
+    },
+    "table": {
+      "id": "ID",
+      "status": "Statut",
+      "reporter": "Auteur",
+      "type": "Type",
+      "date": "Date"
+    },
+    "status": {
+      "sent": "Envoyé",
+      "pending": "En cours",
+      "resolved": "Résolu",
+      "urgent": "Urgent"
+    },
+    "team_view": {
+      "title": "Membres de l'Équipe",
+      "subtitle": "Gérez les accès et les rôles de vos collaborateurs.",
+      "role": "Rôle",
+      "status": "Statut",
+      "admin": "Administrateur",
+      "dev": "Développeur",
+      "online": "En ligne",
+      "offline": "Hors ligne"
+    },
+    "pricing_view": {
+      "title": "Plans & Tarification",
+      "subtitle": "Choisissez le forfait adapté à la taille de votre équipe.",
+      "starter": "Starter",
+      "pro": "Professionnel",
+      "ent": "Entreprise",
+      "current": "Plan actuel",
+      "upgrade": "Mettre à niveau",
+      "features": ["Alertes illimitées", "Webhooks personnalisés", "Support Prioritaire", "Historique 1 an"]
+    }
+  },
+  "login": {
+    "title": "Connexion",
+    "sub": "Entrez vos accès pour gérer vos alertes.",
+    "email": "Adresse Email",
+    "pass": "Mot de passe",
+    "btn": "Se connecter",
+    "loading": "Connexion...",
+    "error": "Identifiants invalides"
+  }
+}
