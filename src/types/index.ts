@@ -1,4 +1,4 @@
-export type Urgency = "Faible" | "Moyen" | "Urgent";
+export type Urgency = "Faible" | "Moyen" | "Critique";
 export type AlertStatus = "sent" | "pending" | "resolved";
 
 export interface Alert {

@@ -51,9 +51,13 @@ export function AlertModal({ alert, onClose }: AlertModalProps) {
                  <p className="text-sm font-black">{alert.type}</p>
                </motion.div>
                <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }} className="bg-foreground/[0.02] p-4 rounded-xl border border-foreground/5">
-                 <p className="text-[9px] font-black text-foreground/20 uppercase tracking-widest mb-1.5">Niveau Urgence</p>
+                 <p className="text-[9px] font-black text-foreground/20 uppercase tracking-widest mb-1.5">Priorité</p>
                  <div className="mt-1">
-                    <span className={`px-2.5 py-1 rounded-full text-[9px] font-black uppercase tracking-widest border border-rose-500/20 bg-rose-500/10 text-rose-500 shadow-sm`}>
+                    <span className={`px-2.5 py-1 rounded-full text-[9px] font-black uppercase tracking-widest border shadow-sm
+                      ${alert.urgency === 'Critique' ? 'bg-rose-500/10 text-rose-500 border-rose-500/20' : 
+                        alert.urgency === 'Moyen' ? 'bg-amber-500/10 text-amber-500 border-amber-500/20' : 
+                        'bg-foreground/5 text-foreground/40 border-foreground/10'}
+                    `}>
                         {alert.urgency}
                     </span>
                  </div>

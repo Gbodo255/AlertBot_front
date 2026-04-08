@@ -52,10 +52,20 @@
     "title": "📋 Signaler un incident",
     "name_label": "Votre nom",
     "name_val": "Marie Dupont",
-    "type_label": "Type de problème",
-    "type_val": "Panne serveur  ▾",
-    "urgency_label": "Urgence",
-    "urgency_levels": ["Faible", "Moyen", "Urgent"],
+    "type_label": "Type d'incident",
+    "type_val": "Urgence  ▾",
+    "urgency_label": "Priorité",
+    "urgency_levels": {
+      "0": "Faible",
+      "1": "Moyen",
+      "2": "Critique"
+    },
+    "incident_types": {
+      "urgence": "Urgence",
+      "information": "Information",
+      "alerte": "Alerte",
+      "autre": "Autre"
+    },
     "desc_label": "Description",
     "desc_val": "Erreurs 500 sur le module de paiement.",
     "btn_send": "Envoyer l'alerte",
@@ -65,7 +75,7 @@
     "tg_bot": "Telegram · Bot",
     "tg_today": "Aujourd'hui",
     "tg_old_msg": "✅ Déploiement v2.1 confirmé",
-    "tg_alert_title": "🚨 URGENT · PANNE SERVEUR",
+    "tg_alert_title": "🚨 CRITIQUE · URGENCE",
     "tg_alert_reporter": "Signalé par",
     "tg_now": "À L'INSTANT"
   },
@@ -83,13 +93,13 @@
     "success_title": "Alerte envoyée !",
     "success_sub": "Votre équipe a été notifiée instantanément sur Telegram. Le calme revient... ou presque.",
     "success_btn": "Retour à l'accueil",
-    "field_name": "Votre Nom ou Équipe",
+    "field_name": "Nom / Prénom",
     "field_type": "Type d'incident",
-    "field_urgency": "Niveau d'urgence",
-    "field_desc": "Message d'alerte",
-    "placeholder_name": "Ex: Marie Dupont / Team Frontend",
+    "field_urgency": "Niveau de priorité",
+    "field_desc": "Description libre",
+    "placeholder_name": "Ex: Jean Dupont",
     "placeholder_desc": "Décrivez l'incident avec le plus de précision possible...",
-    "btn_submit": "Notifier l'équipe sur Telegram",
+    "btn_submit": "Envoyer",
     "btn_submitting": "Envoi en cours..."
   },
   "dashboard": {
@@ -109,7 +119,7 @@
     },
     "stats": {
       "total": "Total Alertes",
-      "urgent": "Urgences 24h",
+      "urgent": "Critiques 24h",
       "avg_time": "Temps moy. (reçu)"
     },
     "table": {
@@ -123,7 +133,7 @@
       "sent": "Envoyé",
       "pending": "En cours",
       "resolved": "Résolu",
-      "urgent": "Urgent"
+      "critique": "Critique"
     },
     "team_view": {
       "title": "Membres de l'Équipe",

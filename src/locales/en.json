@@ -3,94 +3,104 @@
     "problems": "Problems",
     "solution": "Solution",
     "workflow": "How it works",
-    "cta": "Report Incident"
+    "cta": "Report an incident"
   },
   "hero": {
     "headline": "Report. Alert. Breathe.",
     "subtext": "A form in seconds. An immediate alert in your Telegram group. Your team reacts before it gets worse.",
-    "cta_report": "Report Incident",
-    "cta_demo": "View Demo",
+    "cta_report": "Report an incident",
+    "cta_demo": "Watch demo",
     "stat_time": "to report",
-    "stat_delivery": "delivered on Telegram",
+    "stat_delivery": "delivered to Telegram",
     "stat_middlemen": "intermediaries"
   },
   "problem": {
-    "title": "Tired of lingering alerts?",
+    "title": "Tired of alerts that drag on?",
     "sub": "In most teams, incidents lose time long before they are handled.",
     "list": [
-      { "title": "Info gets lost", "desc": "Too many steps between the problem and the team. The chain breaks before arrival." },
+      { "title": "Info gets lost", "desc": "Too many steps between the problem and the team. The chain breaks before arriving." },
       { "title": "It's blurry", "desc": "No one knows what to do or where to start. The problem grows." },
       { "title": "It's slow", "desc": "Panic often arrives before the solution. Every second counts." }
     ]
   },
   "solution": {
     "title": "Simple. Fast. Concrete.",
-    "sub": "AlertBot eliminates any friction between the person seeing the problem and the team fixing it. A form, an alert, an action.",
-    "features": ["Intuitive Form", "Structured Format", "Telegram Webhook", "Urgency Levels"],
+    "sub": "AlertBot eliminates all friction between the person who sees the problem and the team that fixes it. One form, one alert, one action.",
+    "features": ["Intuitive form", "Structured format", "Telegram Webhook", "Urgency levels"],
     "cards": [
-      { "title": "Lightning Form", "desc": "Only the essentials to not lose a single second.", "tag": "→ Fast" },
-      { "title": "Clean Format", "desc": "Useful information, structured for immediate action.", "tag": "→ Clear" },
+      { "title": "Lightning Form", "desc": "Only the essentials so you don't lose a second.", "tag": "→ Fast" },
+      { "title": "Perfect Format", "desc": "Useful info, structured for immediate action.", "tag": "→ Clear" },
       { "title": "Direct Telegram", "desc": "Where everything happens — in the team's pocket.", "tag": "→ Instant" }
     ]
   },
   "carousel": [
-    { "text": "Your team, alerted in real time.", "sub": "Immediate collaboration as soon as the incident is detected." },
-    { "text": "Structure your alerts effortlessly.", "sub": "Every detail counts. AlertBot formats the essentials for you." },
+    { "text": "Your team, alerted in real-time.", "sub": "Immediate collaboration as soon as the incident is detected." },
+    { "text": "Structure your alerts effortlessly.", "sub": "Every detail matters. AlertBot formats the essentials for you." },
     { "text": "Urgency handled wherever you are.", "sub": "Directly on Telegram, the developers' favorite platform." }
   ],
   "workflow": {
     "title": "How it works",
-    "sub": "A three-step process designed for speed. We eliminate the superfluous so the urgency is handled immediately.",
+    "sub": "A three-step process designed for speed. We eliminate the superfluities so that the urgency is handled immediately.",
     "demo_label": "Interactive Demo",
     "steps": [
-      { "label": "STEP 01", "title": "Fast Input", "desc": "A form reduced to the essentials to not lose a second facing the incident." },
-      { "label": "STEP 02", "title": "Auto Structure", "desc": "AlertBot formats your data so it is immediately actionable by the team." },
-      { "label": "STEP 03", "title": "Instant Alert", "desc": "Immediate notification on Telegram with all critical urgency details." }
+      { "label": "STEP 01", "title": "Quick entry", "desc": "A form reduced to the essentials so you don't lose a second in front of the incident." },
+      { "label": "STEP 02", "title": "Auto structure", "desc": "AlertBot formats your data so it can be immediately used by the team." },
+      { "label": "STEP 03", "title": "Instant alert", "desc": "Immediate notification on Telegram with all the critical details of the emergency." }
     ]
   },
   "demo": {
-    "title": "📋 Report Incident",
-    "name_label": "Your Name",
-    "name_val": "John Doe",
-    "type_label": "Problem Type",
-    "type_val": "Server Outage  ▾",
-    "urgency_label": "Urgency",
-    "urgency_levels": ["Low", "Medium", "Urgent"],
+    "title": "📋 Report an incident",
+    "name_label": "Your name",
+    "name_val": "Marie Dupont",
+    "type_label": "Incident Type",
+    "type_val": "Urgency  ▾",
+    "urgency_label": "Priority",
+    "urgency_levels": {
+      "0": "Low",
+      "1": "Medium",
+      "2": "Critical"
+    },
+    "incident_types": {
+      "urgence": "Urgency",
+      "information": "Information",
+      "alerte": "Alert",
+      "autre": "Other"
+    },
     "desc_label": "Description",
     "desc_val": "500 errors on the payment module.",
-    "btn_send": "Send Alert",
+    "btn_send": "Send alert",
     "btn_sending": "Sending...",
     "btn_done": "Sent!",
     "tg_group": "Prod Team Group",
     "tg_bot": "Telegram · Bot",
     "tg_today": "Today",
     "tg_old_msg": "✅ v2.1 deployment confirmed",
-    "tg_alert_title": "🚨 URGENT · SERVER OUTAGE",
+    "tg_alert_title": "🚨 CRITICAL · URGENCY",
     "tg_alert_reporter": "Reported by",
     "tg_now": "JUST NOW"
   },
   "footer": {
     "cta_title": "Save time on the unexpected.",
-    "cta_sub": "Join the teams managing their incidents with the speed and clarity of the future.",
+    "cta_sub": "Join the teams that manage their incidents with the speed and clarity of the future.",
     "cta_btn": "Start for free",
     "copy": "AlertBot. Built for speed.",
     "links": ["Twitter (X)", "GitHub", "LinkedIn"]
   },
   "form_page": {
     "back": "Cancel",
-    "title": "Report Incident",
-    "sub": "Fill in the details to alert the team in real time.",
-    "success_title": "Alert Sent!",
-    "success_sub": "Your team has been notified instantly on Telegram. Calms returns... almost.",
+    "title": "Report an incident",
+    "sub": "Fill in the details to alert the team in real-time.",
+    "success_title": "Alert sent!",
+    "success_sub": "Your team has been notified instantly on Telegram. Calm returns... mostly.",
     "success_btn": "Back to Home",
-    "field_name": "Your Name or Team",
+    "field_name": "Name / First Name",
     "field_type": "Incident Type",
-    "field_urgency": "Urgency Level",
-    "field_desc": "Alert Message",
-    "placeholder_name": "Ex: John Doe / Team Frontend",
+    "field_urgency": "Priority Level",
+    "field_desc": "Free Description",
+    "placeholder_name": "Ex: Jean Dupont",
     "placeholder_desc": "Describe the incident as precisely as possible...",
-    "btn_submit": "Notify Team on Telegram",
-    "btn_submitting": "Sending in progress..."
+    "btn_submit": "Send",
+    "btn_submitting": "Sending..."
   },
   "dashboard": {
     "nav_home": "Home",
@@ -98,8 +108,8 @@
     "logout": "Logout",
     "overview": "Overview",
     "history": "Alert History",
-    "search": "Search for...",
-    "add_alert": "Add alert",
+    "search": "Search...",
+    "add_alert": "Report",
     "sidebar": {
       "dashboard": "Dashboard",
       "team": "Team",
@@ -109,13 +119,13 @@
     },
     "stats": {
       "total": "Total Alerts",
-      "urgent": "24h Urgency",
-      "avg_time": "Avg. Delivery"
+      "urgent": "Critical 24h",
+      "avg_time": "Avg. time (received)"
     },
     "table": {
       "id": "ID",
       "status": "Status",
-      "reporter": "Reporter",
+      "reporter": "Author",
       "type": "Type",
       "date": "Date"
     },
@@ -123,11 +133,11 @@
       "sent": "Sent",
       "pending": "Pending",
       "resolved": "Resolved",
-      "urgent": "Urgent"
+      "critique": "Critical"
     },
     "team_view": {
       "title": "Team Members",
-      "subtitle": "Manage access and roles for your collaborators.",
+      "subtitle": "Manage access and roles for your employees.",
       "role": "Role",
       "status": "Status",
       "admin": "Administrator",
@@ -137,18 +147,18 @@
     },
     "pricing_view": {
       "title": "Plans & Pricing",
-      "subtitle": "Choose the plan adapted to your team size.",
+      "subtitle": "Choose the package adapted to the size of your team.",
       "starter": "Starter",
       "pro": "Professional",
       "ent": "Enterprise",
       "current": "Current plan",
       "upgrade": "Upgrade",
-      "features": ["Unlimited Alerts", "Custom Webhooks", "Priority Support", "1 Year History"]
+      "features": ["Unlimited alerts", "Custom webhooks", "Priority Support", "1 year history"]
     }
   },
   "login": {
     "title": "Login",
-    "sub": "Enter your credentials to manage alerts.",
+    "sub": "Enter your access to manage your alerts.",
     "email": "Email Address",
     "pass": "Password",
     "btn": "Login",
